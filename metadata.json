@@ -1,0 +1,8 @@
+{
+  "name": "Cafe Con Leche R.D",
+  "description": "Periodico digital minimalista y moderno con noticias de última hora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
